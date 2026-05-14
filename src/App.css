@@ -1,0 +1,55 @@
+.app-root {
+  min-height: 100vh;
+  background: #050505;
+  padding: 20px 0 40px;
+}
+
+.app-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  padding: 22px 24px;
+  margin: 0 auto 24px;
+  max-width: 1200px;
+  background: rgba(15, 15, 15, 0.9);
+  border: 1px solid #1f1f1f;
+  border-radius: 999px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+}
+
+.app-tab {
+  border: 1px solid transparent;
+  background: transparent;
+  color: #ddd;
+  padding: 14px 26px;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.app-tab:hover {
+  transform: translateY(-1px);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.app-tab.active {
+  background: #00ff99;
+  border-color: #00ff99;
+  color: #050505;
+  box-shadow: 0 0 25px rgba(0, 255, 153, 0.25);
+}
+
+.app-view {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+@media (max-width: 800px) {
+  .app-tabs {
+    padding: 16px 16px;
+    flex-wrap: wrap;
+  }
+}
